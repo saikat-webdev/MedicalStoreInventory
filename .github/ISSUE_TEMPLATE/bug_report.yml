@@ -1,0 +1,92 @@
+name: Bug Report
+description: Report a bug to help us improve
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill out the form below to help us fix it.
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Brief description of the bug
+      placeholder: "App crashes when scanning image"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Detailed description of the bug
+      placeholder: "Describe what happened..."
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Windows, macOS, Linux, or Android
+      placeholder: "Windows"
+    validations:
+      required: true
+
+  - type: input
+    id: python_version
+    attributes:
+      label: Python Version
+      description: "E.g., 3.10, 3.11"
+      placeholder: "3.11"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Step-by-step instructions to reproduce the bug
+      placeholder: |
+        1. Open the app
+        2. Click "Scan package image"
+        3. Select an image
+        4. Error occurs
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should happen instead
+      placeholder: "The app should scan the image and extract medicine info"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened
+      placeholder: "The app crashed with error message..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: error_log
+    attributes:
+      label: Error Log / Screenshots
+      description: Paste error messages or attach screenshots
+      render: bash
+
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Have you checked?
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: I'm using the latest version
+        - label: I've tried the troubleshooting steps

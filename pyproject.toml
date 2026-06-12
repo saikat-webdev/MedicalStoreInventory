@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medical_store_inventory"
+version = "0.1.0"
+description = "Cross-platform medical store inventory management app"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "toga>=0.4.0",
+    "pytesseract",
+    "Pillow",
+    "SQLAlchemy"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.briefcase]
+project_name = "Medical Store Inventory"
+bundle = "com.example.medicalstoreinventory"
+version = "0.1.0"
+description = "Cross-platform medical store inventory management app"
+requires = ["toga>=0.4.0", "pytesseract", "Pillow", "SQLAlchemy"]
+
+[tool.briefcase.app.medical_store_inventory]
+formal_name = "Medical Store Inventory"
+description = "Cross-platform medical store inventory management with OCR scanning"
+app_module = "medical_store_inventory.app"
+app_class = "MedicalStoreInventoryApp"
+icon = "resources/medical_store_inventory"
+sources = ["src/medical_store_inventory"]
+
+# Windows configuration
+[tool.briefcase.app.medical_store_inventory.windows]
+
+# macOS configuration
+[tool.briefcase.app.medical_store_inventory.macOS]
+universal_build = true
+
+# Linux configuration
+[tool.briefcase.app.medical_store_inventory.linux]
+
+# iOS configuration
+[tool.briefcase.app.medical_store_inventory.iOS]
+
+# Android configuration
+[tool.briefcase.app.medical_store_inventory.android]

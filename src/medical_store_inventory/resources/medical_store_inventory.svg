@@ -1,0 +1,22 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Medical Store Icon: Shopping bag with medical cross -->
+  <rect width="256" height="256" fill="#f0f0f0"/>
+  
+  <!-- Bag -->
+  <path d="M 64 80 L 80 40 L 176 40 L 192 80 L 192 220 Q 192 240 172 240 L 84 240 Q 64 240 64 220 Z" 
+        fill="#2196F3" stroke="#1976D2" stroke-width="2"/>
+  
+  <!-- Handle -->
+  <path d="M 100 40 Q 128 20 156 40" fill="none" stroke="#1976D2" stroke-width="3"/>
+  
+  <!-- Medical Cross -->
+  <g transform="translate(128, 140)">
+    <!-- Vertical bar -->
+    <rect x="-8" y="-30" width="16" height="60" fill="white" rx="2"/>
+    <!-- Horizontal bar -->
+    <rect x="-30" y="-8" width="60" height="16" fill="white" rx="2"/>
+  </g>
+  
+  <!-- Highlight -->
+  <ellipse cx="110" cy="100" rx="20" ry="30" fill="white" opacity="0.2"/>
+</svg>

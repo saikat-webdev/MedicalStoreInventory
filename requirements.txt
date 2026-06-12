@@ -1,0 +1,10 @@
+# Core dependencies
+toga>=0.4.0          # Cross-platform GUI framework
+briefcase>=0.4.0      # Packaging tool for BeeWare
+
+# Image & OCR processing
+pytesseract           # Python wrapper for Tesseract OCR
+Pillow>=10.0.0        # Image processing library
+
+# Database
+SQLAlchemy>=2.0       # SQL toolkit and ORM
